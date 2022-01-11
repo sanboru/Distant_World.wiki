@@ -1,1 +1,1 @@
-Welcome to the Distant_World wiki!
+Distant_Wolrd　Wikiへようこそ！ここでは様々な公式設定や開発ロードマップを閲覧することができます！
